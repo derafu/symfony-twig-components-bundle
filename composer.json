@@ -28,21 +28,21 @@
         "php": "^8.5",
         "derafu/symfony-translation-bundle": "dev-main",
         "derafu/twig-components": "dev-main",
-        "symfony/config": "^8.1",
-        "symfony/dependency-injection": "^8.1",
-        "symfony/framework-bundle": "^8.1",
-        "symfony/http-kernel": "^8.1",
-        "symfony/twig-bundle": "^8.1",
+        "symfony/config": "^8.2",
+        "symfony/dependency-injection": "^8.2",
+        "symfony/framework-bundle": "^8.2",
+        "symfony/http-kernel": "^8.2",
+        "symfony/twig-bundle": "^8.2",
         "symfony/ux-twig-component": "^2.36",
-        "symfony/yaml": "^8.1"
+        "symfony/yaml": "^8.2"
     },
     "require-dev": {
         "ext-xdebug": "*",
         "friendsofphp/php-cs-fixer": "^3.95",
         "phpstan/phpstan": "^2.3",
         "phpunit/phpunit": "^13.4",
-        "symfony/asset": "^8.1",
-        "symfony/asset-mapper": "^8.1"
+        "symfony/asset": "^8.2",
+        "symfony/asset-mapper": "^8.2"
     },
     "scripts": {
         "tests": "XDEBUG_MODE=coverage vendor/bin/phpunit --configuration=phpunit.xml",
