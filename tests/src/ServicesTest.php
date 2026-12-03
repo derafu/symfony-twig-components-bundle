@@ -10,7 +10,7 @@ use Derafu\TwigComponents\Abstract\AbstractComponent;
 use Derafu\TwigComponents\Component\Block\AlertComponent;
 use Derafu\TwigComponents\Exception\TwigComponentException;
 use Derafu\TwigComponentsBundle\DependencyInjection\Compiler\TemplatePathsPass;
-use Derafu\TwigComponentsBundle\TwigComponentsBundle;
+use Derafu\TwigComponentsBundle\DerafuTwigComponentsBundle;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\AssetMapper\AssetMapperInterface;
@@ -21,7 +21,7 @@ use Symfony\Contracts\Translation\TranslatorInterface;
 use Symfony\UX\TwigComponent\ComponentFactory;
 use Twig\Environment;
 
-#[CoversClass(TwigComponentsBundle::class)]
+#[CoversClass(DerafuTwigComponentsBundle::class)]
 #[CoversClass(TemplatePathsPass::class)]
 final class ServicesTest extends TestCase
 {
@@ -76,7 +76,7 @@ final class ServicesTest extends TestCase
 
     public function testBundlePathAndConfigurationAlias(): void
     {
-        $bundle = new TwigComponentsBundle();
+        $bundle = new DerafuTwigComponentsBundle();
         self::assertSame(dirname(__DIR__, 2), $bundle->getPath());
         self::assertSame('derafu_twig_components', $bundle->getContainerExtension()?->getAlias());
     }

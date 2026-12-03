@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace Derafu\TestsTwigComponentsBundle\Fixture;
 
-use Derafu\TranslationBundle\TranslationBundle;
-use Derafu\TwigComponentsBundle\TwigComponentsBundle;
+use Derafu\TranslationBundle\DerafuTranslationBundle;
+use Derafu\TwigComponentsBundle\DerafuTwigComponentsBundle;
 use Symfony\Bundle\FrameworkBundle\FrameworkBundle;
 use Symfony\Bundle\TwigBundle\TwigBundle;
 use Symfony\Component\Config\Loader\LoaderInterface;
@@ -30,14 +30,14 @@ final class Kernel extends BaseKernel
     public function registerBundles(): iterable
     {
         if ($this->bundleFirst) {
-            yield new TwigComponentsBundle();
+            yield new DerafuTwigComponentsBundle();
         }
         yield new FrameworkBundle();
         yield new TwigBundle();
         yield new TwigComponentBundle();
-        yield new TranslationBundle();
+        yield new DerafuTranslationBundle();
         if (!$this->bundleFirst) {
-            yield new TwigComponentsBundle();
+            yield new DerafuTwigComponentsBundle();
         }
     }
 

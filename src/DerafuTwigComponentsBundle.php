@@ -20,7 +20,7 @@ use Symfony\Component\DependencyInjection\Loader\Configurator\ContainerConfigura
 use Symfony\Component\HttpKernel\Bundle\AbstractBundle;
 
 /** Registers the package's existing components in Symfony UX. */
-final class TwigComponentsBundle extends AbstractBundle
+final class DerafuTwigComponentsBundle extends AbstractBundle
 {
     protected string $extensionAlias = 'derafu_twig_components';
 
